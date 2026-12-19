@@ -19,6 +19,7 @@ OUTPUT = os.path.join(OUTPUT_DIR, "entry.txt")
 
 
 def main():
+    # Deterministic: the same 173 characters on every run.
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     with open(OUTPUT, "w", encoding="utf-8") as f:
         f.write(ENTRY)
